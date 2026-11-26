@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="th" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%2308120c%27/%3E%3Ctext x=%2732%27 y=%2745%27 font-size=%2738%27 text-anchor=%27middle%27 fill=%27%23d4b475%27 font-family=%27serif%27%3En%3C/text%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#08120c" />
+  <meta name="description" content="nua✦ Cinema — better movies, better people, a bigger story. Discover films, cast &amp; crew, and a community of movie lovers." />
+  <title>nua✦ — Better Movies · Better People · A Bigger Story</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="js/tailwind-config.js"></script>
+  <script src="js/themes.js"></script>
+  <script defer src="js/bg-video.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="min-h-screen flex flex-col pb-20 md:pb-10 selection:bg-nua-gold selection:text-nua-bg">
+
+  <!-- TOP EDITORIAL BRAND STRIP (Matches Gastbly Showcase Top Header) -->
+  <div class="border-b border-nua-border/80 bg-[#060f0a]/90 px-4 sm:px-8 py-2.5 text-xs">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-4 sm:gap-6">
+        <span class="font-editorial text-xl sm:text-2xl font-semibold tracking-wide gold-gradient-text flex items-center gap-0.5">
+          nua<sup class="text-nua-gold text-xs ml-0.5">✦</sup>
+        </span>
+        <div class="hidden sm:flex items-center gap-3 text-[11px] tracking-[0.2em] uppercase text-nua-gold/85 font-medium">
+          <span>MOVIES</span>
+          <span class="text-nua-gold/50">✦</span>
+          <span>REVIEWS</span>
+          <span class="text-nua-gold/50">✦</span>
+          <span>COMMUNITY</span>
+        </div>
+      </div>
+      <div class="flex items-center gap-3">
+        <p class="font-editorial italic text-sm sm:text-base text-nua-gold/90 tracking-wide">
+          Better Movies <span class="mx-1 text-nua-gold/50">·</span> Better People <span class="mx-1 text-nua-gold/50">·</span> A Bigger Story
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN STICKY NAVIGATION BAR -->
+  <header class="sticky top-0 z-40 bg-[#08120d]/95 backdrop-blur-md border-b border-nua-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 h-16 flex items-center justify-between gap-3">
+      <!-- Brand Logo -->
+      <div class="flex items-center gap-8">
+        <button id="brandHomeBtn" type="button" class="text-left group focus:outline-none">
+          <span class="font-editorial text-3xl font-bold tracking-tight text-nua-gold group-hover:text-nua-goldLight transition flex items-center">
+            nua<span class="text-sm -mt-3 ml-0.5 text-nua-goldLight">✦</span>
+          </span>
+        </button>
+
+        <!-- Primary Navigation Links -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-nua-text/80" aria-label="Main Navigation">
+          <button type="button" data-nav="home" class="nav-tab-btn nav-active hover:text-nua-gold transition py-1">Home</button>
+          <button type="button" data-nav="detail" class="nav-tab-btn hover:text-nua-gold transition py-1">Movie Detail</button>
+          <button type="button" data-nav="movies" class="nav-tab-btn hover:text-nua-gold transition py-1">Movies &amp; Diary</button>
+          <button type="button" data-nav="community" class="nav-tab-btn hover:text-nua-gold transition py-1">Community</button>
+          <button type="button" data-nav="vip" class="nav-tab-btn hover:text-nua-gold transition py-1 flex items-center gap-1">
+            <span class="text-nua-gold">♛</span> NUA+
+          </button>
+          <button type="button" data-nav="people" class="nav-tab-btn hover:text-nua-gold transition py-1 flex items-center gap-1">
+            <span class="text-nua-gold">👥</span> People
+          </button>
+        </nav>
+      </div>
+
+      <!-- Right Controls: Search + Letterboxd Quick Log + Profile -->
+      <div class="flex items-center gap-2.5 sm:gap-3.5">
+        <div class="relative w-36 sm:w-56 md:w-64">
+          <svg class="w-4 h-4 text-nua-muted absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/>
+          </svg>
+          <input
+            id="globalSearchInput"
+            type="text"
+            placeholder="Search films, actors, directors..."
+            class="w-full bg-[#0d1c14] border border-nua-border focus:border-nua-gold/70 rounded-full pl-9 pr-12 py-1.5 text-xs sm:text-sm text-nua-text placeholder-nua-muted/70 focus:outline-none transition"
+          />
+          <span class="hidden sm:inline-block absolute right-3 top-1/2 -translate-y-1/2 text-[10px] text-nua-muted border border-nua-border rounded px-1.5 py-0.5 bg-[#09140e]">⌘K</span>
+        </div>
+
+        <!-- Letterboxd-style + Log button -->
+        <button
+          id="openQuickLogBtn"
+          type="button"
+          class="gold-pill-btn rounded-full px-3.5 py-1.5 text-xs sm:text-sm flex items-center gap-1.5 shrink-0"
+          title="Log or review a film"
+        >
+          <span class="text-base leading-none font-bold">+</span>
+          <span>Log</span>
+        </button>
+
+        <!-- User Diary / Profile Pill -->
+        <button
+          id="profileDiaryBtn"
+          type="button"
+          class="flex items-center gap-2 bg-[#0d1d15] hover:bg-[#11271b] border border-nua-border rounded-full p-1 pr-2.5 transition"
+          title="Your profile"
+        >
+          <img
+            id="navAvatar"
+            src="assets/images/avatar-1.jpg"
+            alt=""
+            class="w-7 h-7 rounded-full object-cover border border-nua-gold/50"
+            />
+          <span id="navProfileName" class="text-xs font-medium text-nua-gold hidden sm:inline max-w-[96px] truncate">Guest</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main id="mainContainer" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-8 py-6 space-y-10">
+    <!-- ==========================================
+         SECTION 1: HOME PAGE (1. HOME PAGE)
+         ========================================== -->
+    <section id="view-home" class="view-section space-y-9">
+
+      <!-- Hero Banner -->
+      <div class="relative rounded-2xl overflow-hidden border border-nua-gold/25 shadow-2xl bg-[#0a1711] min-h-[300px] sm:min-h-[380px] flex items-center">
+        <img
+          src="assets/images/hero-home-banner.jpg"
+          alt="nua Hero Cinema Banner"
+          class="absolute inset-0 w-full h-full object-cover object-center opacity-85"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#07110b] via-[#09150f]/85 to-transparent"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-[#08120c] via-transparent to-black/30"></div>
+
+        <div class="relative z-10 p-6 sm:p-10 md:p-12 max-w-xl space-y-4">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-black/45 border border-nua-gold/30 text-nua-gold text-xs">
+            <span>✦</span>
+            <span>CURATED FILM SOCIETY &amp; SOCIAL DIARY</span>
+          </div>
+          <h1 class="font-editorial text-4xl sm:text-5xl md:text-6xl font-semibold text-nua-text leading-[1.08]">
+            Good Movies<br />
+            <span class="gold-gradient-text">Make Better People</span>
+          </h1>
+          <p class="text-sm sm:text-base text-nua-text/80 font-light leading-relaxed max-w-md">
+            พื้นที่สำหรับคนรักหนัง บันทึกหนังที่ดู เขียนรีวิว ให้คะแนน และแลกเปลี่ยนมุมมองที่ลึกซึ้งกว่าที่เคยในสไตล์ <span class="text-nua-gold font-medium">nua✦</span>
+          </p>
+          <div class="pt-2 flex flex-wrap items-center gap-3">
+            <button
+              id="heroExploreBtn"
+              type="button"
+              class="gold-pill-btn rounded-full px-6 py-2.5 text-sm inline-flex items-center gap-2"
+            >
+              <span>Explore Movies</span>
+              <span>→</span>
+            </button>
+            <button
+              id="heroLogFilmBtn"
+              type="button"
+              class="px-5 py-2.5 rounded-full text-sm font-medium bg-black/50 hover:bg-black/70 text-nua-gold border border-nua-gold/40 transition inline-flex items-center gap-2"
+            >
+              <span>✎ เขียนรีวิวหนังเรื่องล่าสุด</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Letterboxd Quick Personal Stats Strip -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+        <button type="button" data-diary-filter="watched" class="diary-stat-card glass-card rounded-xl p-4 text-left hover:border-nua-gold/50 transition group">
+          <div class="flex items-center justify-between text-xs text-nua-muted">
+            <span>FILMS WATCHED</span>
+            <span class="text-nua-gold group-hover:scale-110 transition">👁</span>
+          </div>
+          <div id="statWatchedCount" class="font-editorial text-3xl font-bold text-nua-text mt-1">4</div>
+          <div class="text-[11px] text-nua-gold/80 mt-0.5">คลิกเพื่อดูรายการที่ดูแล้ว →</div>
+        </button>
+
+        <button type="button" data-diary-filter="liked" class="diary-stat-card glass-card rounded-xl p-4 text-left hover:border-nua-gold/50 transition group">
+          <div class="flex items-center justify-between text-xs text-nua-muted">
+            <span>FAVORITE / LIKED</span>
+            <span class="text-nua-gold group-hover:scale-110 transition">♥</span>
+          </div>
+          <div id="statLikedCount" class="font-editorial text-3xl font-bold text-nua-text mt-1">3</div>
+          <div class="text-[11px] text-nua-gold/80 mt-0.5">หนังที่คุณกดหัวใจ →</div>
+        </button>
+
+        <button type="button" data-diary-filter="watchlist" class="diary-stat-card glass-card rounded-xl p-4 text-left hover:border-nua-gold/50 transition group">
+          <div class="flex items-center justify-between text-xs text-nua-muted">
+            <span>WATCHLIST</span>
+            <span class="text-nua-gold group-hover:scale-110 transition">＋</span>
+          </div>
+          <div id="statWatchlistCount" class="font-editorial text-3xl font-bold text-nua-text mt-1">2</div>
+          <div class="text-[11px] text-nua-gold/80 mt-0.5">รายการหนังที่เก็บไว้ดู →</div>
+        </button>
+
+        <button type="button" id="statReviewsBtn" class="glass-card rounded-xl p-4 text-left hover:border-nua-gold/50 transition group">
+          <div class="flex items-center justify-between text-xs text-nua-muted">
+            <span>REVIEWS &amp; LOGS</span>
+            <span class="text-nua-gold group-hover:scale-110 transition">★</span>
+          </div>
+          <div id="statReviewsCount" class="font-editorial text-3xl font-bold text-nua-gold mt-1">6</div>
+          <div class="text-[11px] text-nua-gold/80 mt-0.5">บันทึกไดอารี่และรีวิว →</div>
+        </button>
+      </div>
+
+      <!-- TRENDING NOW (Matches Reference Screen 1: 5 Posters Row) -->
+      <div class="space-y-4">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 class="text-lg sm:text-xl font-semibold text-nua-text tracking-tight">Trending Now</h2>
+            <p class="text-xs text-nua-muted">คลิกที่โปสเตอร์เพื่อดูรายละเอียด หรือกดไอคอน 👁 ♥ ＋ แบบ Letterboxd</p>
+          </div>
+          <button
+            id="trendingSeeAllBtn"
+            type="button"
+            class="text-xs sm:text-sm text-nua-gold hover:text-nua-goldLight font-medium flex items-center gap-1 transition"
+          >
+            <span>See All</span>
+            <span>→</span>
+          </button>
+        </div>
+
+        <div id="trendingGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+
+      <!-- POPULAR REVIEWS THIS WEEK (Letterboxd Social Feed in Gastbly Style) -->
+      <div class="space-y-4">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 class="text-lg sm:text-xl font-semibold text-nua-text">Popular Reviews This Week</h2>
+            <p class="text-xs text-nua-muted">รีวิวยอดนิยมจากสมาชิกคอมมูนิตี้ nua✦ สัปดาห์นี้</p>
+          </div>
+          <button
+            id="homeWriteReviewBtn"
+            type="button"
+            class="text-xs text-nua-gold border border-nua-gold/30 hover:bg-nua-gold/10 rounded-full px-3.5 py-1.5 transition"
+          >
+            + เขียนรีวิวของคุณ
+          </button>
+        </div>
+
+        <div id="homeReviewsFeed" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+
+      <!-- JOIN OUR COMMUNITY BANNER (Matches Bottom of Reference Screen 1) -->
+      <div class="glass-card rounded-2xl overflow-hidden border border-nua-gold/25 grid grid-cols-1 md:grid-cols-12 items-center">
+        <div class="p-6 sm:p-8 md:col-span-6 space-y-3">
+          <div class="text-xs uppercase tracking-widest text-nua-gold">nua✦ Film Club</div>
+          <h3 class="font-editorial text-2xl sm:text-3xl font-semibold text-nua-text">Join Our Community</h3>
+          <p class="text-xs sm:text-sm text-nua-muted leading-relaxed">
+            พูดคุยแลกเปลี่ยนมุมมองหลังดูหนังจบ จัดลิสต์หนังในดวงใจ และร่วมวงสนทนากับนักดูหนังสายลึกจากทั่วประเทศ
+          </p>
+          <div class="pt-1">
+            <button
+              id="joinCommunityBannerBtn"
+              type="button"
+              class="gold-pill-btn rounded-full px-5 py-2 text-xs sm:text-sm inline-flex items-center gap-1.5"
+            >
+              <span>Join Now</span>
+              <span>→</span>
+            </button>
+          </div>
+        </div>
+        <div class="md:col-span-6 h-48 sm:h-56 md:h-full relative">
+          <img
+            src="assets/images/community-promo-banner.jpg"
+            alt="Join Our Community"
+            class="w-full h-full object-cover"
+          />
+          <div class="absolute inset-0 bg-gradient-to-r from-[#0d1c14] via-transparent to-transparent hidden md:block"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MOBILE BOTTOM NAVIGATION BAR (Matches the 3 iPhone Mockups in the Reference Image) -->
+  <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-[#08150e]/95 backdrop-blur-lg border-t border-nua-border px-4 py-2 flex items-center justify-around text-[11px]" aria-label="Mobile Navigation">
+    <button type="button" data-nav="home" class="mobile-nav-btn flex flex-col items-center gap-0.5 text-nua-gold">
+      <span class="text-base">⌂</span>
+      <span>Home</span>
+    </button>
+    <button type="button" data-nav="movies" class="mobile-nav-btn flex flex-col items-center gap-0.5 text-nua-muted">
+      <span class="text-base">🎞</span>
+      <span>Movies</span>
+    </button>
+    <button type="button" data-nav="detail" class="mobile-nav-btn flex flex-col items-center gap-0.5 text-nua-muted">
+      <span class="text-base">★</span>
+      <span>Detail</span>
+    </button>
+    <button type="button" data-nav="community" class="mobile-nav-btn flex flex-col items-center gap-0.5 text-nua-muted">
+      <span class="text-base">💬</span>
+      <span>Community</span>
+    </button>
+    <button type="button" data-nav="vip" class="mobile-nav-btn flex flex-col items-center gap-0.5 text-nua-muted">
+      <span class="text-base">♛</span>
+      <span>NUA+</span>
+    </button>
+    <button type="button" data-nav="people" class="mobile-nav-btn flex flex-col items-center gap-0.5 text-nua-muted">
+      <span class="text-base">👥</span>
+      <span>People</span>
+    </button>
+  </nav>
+
+  <!-- ==========================================
+       MODAL 1: LETTERBOXD LOG / REVIEW MODAL
+       ========================================== -->
+  <div id="logModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass-card rounded-2xl max-w-lg w-full p-6 space-y-4 border border-nua-gold/40 shadow-2xl">
+      <div class="flex items-center justify-between border-b border-nua-border pb-3">
+        <div>
+          <span class="text-[11px] uppercase tracking-widest text-nua-gold">nua✦ Film Diary</span>
+          <h3 class="font-editorial text-2xl font-semibold text-nua-text">I Watched...</h3>
+        </div>
+        <button id="closeLogModalBtn" type="button" class="text-nua-muted hover:text-nua-text text-lg px-2">✕</button>
+      </div>
+
+      <form id="logReviewForm" class="space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs text-nua-muted mb-1">เลือกภาพยนตร์ (Film)</label>
+            <select id="logMovieSelect" class="w-full bg-[#09140e] border border-nua-border rounded-xl px-3 py-2 text-xs sm:text-sm text-nua-text focus:border-nua-gold focus:outline-none">
+              <!-- Populated by JS -->
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs text-nua-muted mb-1">วันที่รับชม (Date Watched)</label>
+            <input id="logDateInput" type="date" value="2026-10-17" class="w-full bg-[#09140e] border border-nua-border rounded-xl px-3 py-2 text-xs sm:text-sm text-nua-text focus:border-nua-gold focus:outline-none" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 items-center bg-[#09150f] border border-nua-border rounded-xl p-3">
+          <div>
+            <label class="block text-xs text-nua-muted mb-1">คะแนนของคุณ (Score / 10)</label>
+            <div class="flex items-center gap-2">
+              <input id="logScoreInput" type="range" min="5.0" max="10.0" step="0.1" value="9.0" class="accent-[#d4b475] w-full" />
+              <span id="logScoreDisplay" class="text-sm font-bold text-nua-gold w-10 text-right">9.0</span>
+            </div>
+          </div>
+          <div class="flex items-center justify-around pt-2 sm:pt-0">
+            <label class="inline-flex items-center gap-1.5 text-xs text-nua-text cursor-pointer">
+              <input id="logLikedCheckbox" type="checkbox" checked class="accent-[#d4b475] rounded" />
+              <span>♥ Liked</span>
+            </label>
+            <label class="inline-flex items-center gap-1.5 text-xs text-nua-text cursor-pointer">
+              <input id="logRewatchCheckbox" type="checkbox" class="accent-[#d4b475] rounded" />
+              <span>↻ Rewatch</span>
+            </label>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs text-nua-muted mb-1">ชื่อผู้รีวิว (Username)</label>
+          <input id="logAuthorInput" type="text" value="NuaCinephile" required class="w-full bg-[#09140e] border border-nua-border rounded-xl px-3.5 py-2 text-xs sm:text-sm text-nua-text focus:border-nua-gold focus:outline-none" />
+        </div>
+
+        <div>
+          <label class="block text-xs text-nua-muted mb-1">บทวิจารณ์ / ความประทับใจ (Review)</label>
+          <textarea id="logReviewTextInput" rows="3" required placeholder="เขียนรีวิวของคุณ เช่น งานภาพสวยสะกดอารมณ์ บทภาพยนตร์คมคาย..." class="w-full bg-[#09140e] border border-nua-border rounded-xl px-3.5 py-2 text-xs sm:text-sm text-nua-text focus:border-nua-gold focus:outline-none"></textarea>
+        </div>
+
+        <div class="flex items-center justify-end gap-2 pt-2">
+          <button id="cancelLogModalBtn" type="button" class="px-4 py-2 rounded-full text-xs text-nua-muted hover:text-nua-text">
+            ยกเลิก
+          </button>
+          <button type="submit" class="gold-pill-btn rounded-full px-6 py-2 text-xs sm:text-sm">
+            Save Review &amp; Log
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       MODAL 2: TRAILER / NUA+ CONTENT / BTS LIGHTBOX MODAL
+       ========================================== -->
+  <div id="mediaModal" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-md flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
+    <div class="glass-card rounded-2xl max-w-4xl w-full overflow-hidden border border-nua-gold/45 shadow-2xl my-auto">
+      <!-- Top Bar Above Viewport (Never blocks the image!) -->
+      <div class="flex items-center justify-between gap-3 px-4 sm:px-6 py-3 bg-[#08120d] border-b border-nua-border">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <span id="mediaModalBadge" class="inline-block px-3 py-0.5 rounded-full text-[11px] uppercase tracking-widest bg-nua-gold text-nua-bg font-semibold shrink-0">
+            OFFICIAL TRAILER
+          </span>
+          <span id="mediaModalCounter" class="text-xs text-nua-gold/90 font-mono px-2 py-0.5 rounded bg-nua-gold/10 border border-nua-gold/25">
+            1 / 3
+          </span>
+        </div>
+        <div class="flex items-center gap-2">
+          <button
+            id="mediaToggleCleanViewBtn"
+            type="button"
+            class="px-2.5 py-1 rounded-full text-[11px] bg-[#0e2017] hover:bg-[#142c1f] text-nua-text border border-nua-border transition"
+            title="ซ่อนแถบควบคุมเพื่อดูภาพเต็มตา"
+          >
+            🔍 ดูภาพเต็ม (Clean View)
+          </button>
+          <button id="closeMediaModalBtn" type="button" class="w-8 h-8 rounded-full bg-black/70 text-nua-text hover:text-nua-gold border border-nua-border flex items-center justify-center transition">
+            ✕
+          </button>
+        </div>
+      </div>
+
+      <!-- 16:9 Cinema & BTS Lightbox Viewport -->
+      <div id="mediaViewportContainer" class="relative aspect-video bg-[#050d08] flex items-center justify-center overflow-hidden select-none group">
+        <img id="mediaModalImg" src="assets/images/bts-arrakis-desert.jpg" alt="Preview" class="w-full h-full object-cover transition duration-500" />
+        <div id="mediaViewportGradient" class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/20 pointer-events-none transition-opacity duration-300"></div>
+
+        <!-- Active Stream Status Pill (Top Left inside viewport) -->
+        <div id="mediaStreamStatusPill" class="absolute top-3 left-3.5 px-3 py-1 rounded-full bg-black/75 backdrop-blur-md border border-nua-gold/35 text-[11px] text-nua-gold flex items-center gap-1.5">
+          <span id="mediaStreamDot" class="w-2 h-2 rounded-full bg-nua-gold"></span>
+          <span id="mediaStreamStatusText">4K MASTER STILL • READY TO PLAY</span>
+        </div>
+
+        <!-- Center Play/Pause Overlay Button -->
+        <button
+          id="mediaCenterPlayBtn"
+          type="button"
+          class="relative z-10 w-16 h-16 rounded-full bg-black/70 hover:bg-nua-gold hover:text-nua-bg text-nua-gold border-2 border-nua-gold flex items-center justify-center text-2xl shadow-2xl transition transform hover:scale-105"
+          title="จำลองการเล่นวิดีโอสารคดี / คอมเมนทารี"
+        >
+          <span id="mediaCenterPlayIcon">▶</span>
+        </button>
+
+        <!-- Prev / Next Gallery Arrows -->
+        <button
+          id="mediaModalPrevBtn"
+          type="button"
+          class="absolute left-3 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full bg-black/75 hover:bg-nua-gold hover:text-nua-bg text-nua-text border border-nua-gold/40 flex items-center justify-center text-lg transition"
+          title="ภาพ/ตอนก่อนหน้า (ลูกศรซ้าย)"
+        >
+          ‹
+        </button>
+        <button
+          id="mediaModalNextBtn"
+          type="button"
+          class="absolute right-3 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full bg-black/75 hover:bg-nua-gold hover:text-nua-bg text-nua-text border border-nua-gold/40 flex items-center justify-center text-lg transition"
+          title="ภาพ/ตอนถัดไป (ลูกศรขวา)"
+        >
+          ›
+        </button>
+
+        <!-- Simulated Director Audio Commentary Subtitle Overlay -->
+        <div id="mediaCommentaryCaption" class="hidden absolute bottom-14 left-1/2 -translate-x-1/2 z-10 max-w-xl w-[90%] px-4 py-2 rounded-xl bg-black/85 border border-nua-gold/40 text-center text-xs sm:text-sm text-nua-goldLight shadow-lg">
+          🎙 “ในการถ่ายทำฉากนี้ เราเลือกใช้แสงธรรมชาติและจัดวางองค์ประกอบภาพให้ผู้ชมรู้สึกเหมือนอยู่ในเหตุการณ์จริง...”
+        </div>
+
+        <!-- Interactive Player Scrubber Bar at Bottom of Viewport -->
+        <div id="mediaPlayerControlsBar" class="absolute bottom-0 inset-x-0 z-10 px-4 py-2.5 bg-gradient-to-t from-black/95 via-black/80 to-transparent flex flex-col gap-1.5">
+          <div id="mediaProgressTrack" class="w-full h-1.5 bg-white/20 rounded-full overflow-hidden cursor-pointer">
+            <div id="mediaProgressFill" class="h-full bg-nua-gold w-[22%] transition-all duration-300"></div>
+          </div>
+          <div class="flex items-center justify-between text-[11px] text-nua-text/90">
+            <div class="flex items-center gap-3">
+              <button id="mediaPlayToggleBtn" type="button" class="text-nua-gold hover:text-nua-goldLight font-semibold flex items-center gap-1">
+                <span id="mediaBarPlayLabel">▶ เล่นฟุตเทจเบื้องหลัง</span>
+              </button>
+              <span id="mediaTimeDisplay" class="font-mono text-nua-muted">00:48 / 04:15</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <button id="mediaCommentaryToggleBtn" type="button" class="px-2 py-0.5 rounded bg-nua-gold/15 border border-nua-gold/30 text-nua-gold hover:bg-nua-gold/25 transition">
+                🎧 ซับไตเติลบรรยายเบื้องหลัง: ปิด
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Content & Interactive Details Below Viewport -->
+      <div class="p-5 sm:p-6 space-y-4 bg-[#09140e]">
+        <div class="flex flex-wrap items-start justify-between gap-3">
+          <div class="space-y-1">
+            <h3 id="mediaModalTitle" class="font-editorial text-2xl sm:text-3xl font-bold text-nua-text">
+              Dune: Part Two
+            </h3>
+            <p id="mediaModalSubtitle" class="text-xs sm:text-sm text-nua-gold">
+              4K Dolby Vision &amp; Dolby Atmos Screening Room
+            </p>
+          </div>
+          <button
+            id="mediaJumpToMovieBtn"
+            type="button"
+            class="px-3.5 py-1.5 rounded-full text-xs bg-[#0e2017] hover:bg-[#142c1f] text-nua-gold border border-nua-gold/35 transition"
+          >
+            🎬 ดูหน้าข้อมูลหนังเรื่องนี้ →
+          </button>
+        </div>
+
+        <!-- NUA+ Membership Gate / Unlock Banner (Visible when viewing NUA+ items as guest) -->
+        <div id="mediaVipUnlockBanner" class="hidden bg-gradient-to-r from-[#0e1f11] via-[#242012] to-[#0e1e14] border border-nua-gold/50 rounded-xl p-3.5 flex flex-wrap items-center justify-between gap-3">
+          <div class="space-y-0.5">
+            <div class="text-xs font-semibold text-nua-gold flex items-center gap-1.5">
+              <span>🔒</span>
+              <span>โหมดตัวอย่างสำหรับผู้เยี่ยมชม (NUA+ Preview Mode)</span>
+            </div>
+            <p class="text-[11px] text-nua-text/85">กดปลดล็อกสถานะ NUA+ เพื่อเปิดดูทุกตอน อ่านบทภาพยนตร์ต้นฉบับ และบันทึกกองถ่ายครบทั้งหมด</p>
+          </div>
+          <button
+            id="mediaInlineUnlockVipBtn"
+            type="button"
+            class="gold-pill-btn rounded-full px-4 py-1.5 text-xs font-semibold shrink-0"
+          >
+            ♛ ปลดล็อก NUA+ ทันที (ฟรี)
+          </button>
+        </div>
+
+        <!-- Thumbnail / Chapter / Episode Switcher Strip -->
+        <div id="mediaModalThumbsWrap" class="space-y-2">
+          <div class="flex items-center justify-between text-xs">
+            <span id="mediaStripHeading" class="font-semibold text-nua-gold">🎞 เลือกฉากเบื้องหลัง / ตอนย่อย (คลิกเพื่อสลับดู)</span>
+            <span class="text-[11px] text-nua-muted">ใช้ปุ่มลูกศร ◀ ▶ บนคีย์บอร์ดเพื่อเลื่อนได้</span>
+          </div>
+          <div id="mediaModalThumbsStrip" class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Main Description & Deep Production / Screenplay Reader Box -->
+        <div class="bg-[#0c1a12] border border-nua-border rounded-xl p-4 space-y-3">
+          <p id="mediaModalBody" class="text-xs sm:text-sm text-nua-text/90 leading-relaxed"></p>
+          <div id="mediaModalDeepBox" class="pt-2 border-t border-nua-border/70 text-xs text-nua-muted space-y-2">
+            <!-- Extra specs, director quote, or screenplay excerpt populated by JS -->
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between pt-2 border-t border-nua-border">
+          <span id="mediaModalFooterNote" class="text-xs text-nua-muted">nua✦ Exclusive Cinema Stream &amp; Production Archive</span>
+          <div class="flex items-center gap-2">
+            <button id="mediaModalNextTextBtn" type="button" class="px-4 py-1.5 rounded-full text-xs bg-[#0f2117] hover:bg-[#142d1f] text-nua-gold border border-nua-gold/30 transition">
+              ดูฉากถัดไป →
+            </button>
+            <button id="mediaModalActionBtn" type="button" class="gold-pill-btn rounded-full px-5 py-1.5 text-xs">
+              Done
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       MODAL 3: ACTOR / DIRECTOR FILMOGRAPHY PROFILE MODAL
+       ========================================== -->
+  <div id="personModal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
+    <div class="glass-card rounded-2xl max-w-3xl w-full overflow-hidden border border-nua-gold/45 shadow-2xl my-8">
+      <!-- Top Profile Header -->
+      <div class="relative bg-gradient-to-r from-[#0d1c13] via-[#102318] to-[#0a160f] p-6 sm:p-8 border-b border-nua-border">
+        <button
+          id="closePersonModalBtn"
+          type="button"
+          class="absolute top-4 right-4 w-9 h-9 rounded-full bg-black/60 text-nua-muted hover:text-nua-gold flex items-center justify-center transition"
+        >
+          ✕
+        </button>
+
+        <div class="flex flex-col sm:flex-row items-center sm:items-start gap-5">
+          <img
+            id="personModalAvatar"
+            src=""
+            alt="Actor Avatar"
+            class="w-24 h-24 sm:w-28 sm:h-28 rounded-full object-cover border-2 border-nua-gold shadow-xl shrink-0"
+          />
+          <div class="space-y-2 text-center sm:text-left flex-1">
+            <div class="inline-flex items-center gap-2 px-3 py-0.5 rounded-full bg-nua-gold/15 border border-nua-gold/35 text-nua-gold text-[11px] font-semibold uppercase tracking-wider">
+              <span>✦</span>
+              <span id="personModalRoleBadge">ACTOR / FILMMAKER</span>
+            </div>
+            <h2 id="personModalName" class="font-editorial text-3xl sm:text-4xl font-bold text-nua-text">
+              Timothée Chalamet
+            </h2>
+            <p id="personModalBio" class="text-xs sm:text-sm text-nua-text/85 leading-relaxed font-light max-w-xl">
+              นักแสดงหนุ่มมากฝีมือผู้ได้รับการเสนอชื่อเข้าชิงรางวัลออสการ์ มีผลงานโดดเด่นทั้งภาพยนตร์ฟอร์มยักษ์และภาพยนตร์อินดี้
+            </p>
+            <div class="pt-1 flex flex-wrap items-center justify-center sm:justify-start gap-2">
+              <span id="personModalMovieCountBadge" class="text-xs text-nua-gold font-medium bg-[#08120d] border border-nua-border rounded-full px-3 py-1">
+                🎬 1 ภาพยนตร์ในระบบ nua✦
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filmography Body -->
+      <div class="p-6 sm:p-7 space-y-6 max-h-[65vh] overflow-y-auto">
+        <!-- Movies in nua Catalog -->
+        <div class="space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="text-sm sm:text-base font-semibold text-nua-gold flex items-center gap-2">
+              <span>🎞</span>
+              <span>รายชื่อหนังที่ร่วมงานในระบบ nua✦ (คลิกเพื่อเข้าสู่หน้าหนัง)</span>
+            </h3>
+          </div>
+          <div id="personModalMoviesGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Additional Career Filmography List -->
+        <div class="space-y-2.5 pt-3 border-t border-nua-border">
+          <h4 class="text-xs sm:text-sm font-semibold text-nua-text uppercase tracking-wider">
+            🌟 ผลงานเด่นอื่นๆ ในสายอาชีพ (Career Filmography &amp; Credits)
+          </h4>
+          <div id="personModalNotableWorks" class="flex flex-wrap gap-2">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toastBanner" class="fixed bottom-16 md:bottom-6 right-6 z-50 hidden bg-[#0f2117] border border-nua-gold text-nua-text px-4 py-3 rounded-xl shadow-2xl text-xs sm:text-sm flex items-center gap-2.5">
+    <span class="text-nua-gold text-base">✦</span>
+    <span id="toastMessage">บันทึกข้อมูลเรียบร้อยแล้ว</span>
+  </div>
+
+
+  <!-- APPLICATION SCRIPTS -->
+  <script>
+    window.NUA_BASE_PATH = '';
+    window.NUA_CURRENT_PAGE = 'home';
+  </script>
+  <script defer src="js/config.js"></script>
+  <script defer src="js/security.js"></script>
+  <script defer src="js/settings.js"></script>
+  <script defer src="js/tmdb.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/auth.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>

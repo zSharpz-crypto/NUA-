@@ -1,0 +1,99 @@
+:root {
+  color-scheme: dark;
+  /* defaults = NUA Green; js/themes.js overrides these per theme */
+  --nua-bg: 8 18 12; --nua-bgMid: 8 19 14; --nua-bgEnd: 7 16 11; --nua-glow: 24 54 37;
+  --nua-surface: 11 24 17; --nua-card: 14 30 21; --nua-cardHover: 17 39 26; --nua-border: 24 49 34;
+  --nua-gold: 212 180 117; --nua-goldLight: 229 202 146; --nua-goldDark: 168 137 76;
+  --nua-muted: 146 160 148; --nua-text: 243 239 230;
+}
+
+body {
+  background-color: rgb(var(--nua-bg));
+  background-image:
+    radial-gradient(circle at 18% 0%, rgb(var(--nua-gold) / 0.08) 0%, transparent 45%),
+    radial-gradient(circle at 85% 15%, rgb(var(--nua-glow) / 0.28) 0%, transparent 50%),
+    linear-gradient(180deg, rgb(var(--nua-bg)) 0%, rgb(var(--nua-bgMid)) 50%, rgb(var(--nua-bgEnd)) 100%);
+  color: rgb(var(--nua-text));
+  font-family: 'Inter', 'Prompt', sans-serif;
+  overflow-x: hidden;
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  letter-spacing: 0.01em;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #f3dfb6 0%, #d4b475 50%, #b59252 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-pill-btn {
+  background: linear-gradient(180deg, #dfc184 0%, #c9a663 100%);
+  color: #0c1610;
+  font-weight: 600;
+  transition: all 0.22s ease;
+  box-shadow: 0 4px 18px rgba(212, 180, 117, 0.22);
+}
+
+.gold-pill-btn:hover {
+  background: linear-gradient(180deg, #ead19a 0%, #d5b472 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 22px rgba(212, 180, 117, 0.34);
+}
+
+.glass-card {
+  background: rgba(13, 29, 20, 0.82);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 180, 117, 0.16);
+}
+
+.glass-card-subtle {
+  background: rgba(11, 25, 17, 0.72);
+  border: 1px solid rgba(212, 180, 117, 0.11);
+}
+
+.poster-card {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.poster-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(212, 180, 117, 0.45);
+}
+
+.nav-active {
+  color: #d4b475;
+  position: relative;
+}
+
+.nav-active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -8px;
+  height: 2px;
+  background: #d4b475;
+  border-radius: 2px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #08120c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #173122;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d4b475;
+}

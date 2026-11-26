@@ -1,0 +1,836 @@
+{
+  "_about": "Trial pull from English Wikipedia article pages, 2026-11-15. Wikidata and Thai Wikipedia could not be reached from this session. Top fields (director, writer, studio, releaseDate, runtime, cast[]) match the MOVIES shape in js/data.js; the rest are new optional fields. cast[].img is empty because Wikipedia has no usable actor photos for this.",
+  "movies": [
+    {
+      "id": "dune-2",
+      "title": "Dune: Part Two",
+      "year": 2024,
+      "director": "Denis Villeneuve",
+      "writer": "Denis Villeneuve",
+      "studio": "Legendary Pictures",
+      "releaseDate": "1 Mar 2024",
+      "runtime": "165 mins",
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "writers": [
+        "Denis Villeneuve",
+        "Jon Spaihts"
+      ],
+      "producers": [
+        "Mary Parent",
+        "Cale Boyter",
+        "Patrick McCormick",
+        "Tanya Lapointe",
+        "Denis Villeneuve"
+      ],
+      "studios": [
+        "Legendary Pictures"
+      ],
+      "distributors": [
+        {
+          "name": "Warner Bros. Pictures",
+          "region": "Worldwide"
+        }
+      ],
+      "releaseDates": [
+        {
+          "date": "2024-02-06",
+          "place": "Auditorio Nacional (premiere)"
+        },
+        {
+          "date": "2024-03-01",
+          "place": "United States"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Timothée Chalamet",
+          "role": "Paul Atreides",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Zendaya",
+          "role": "Chani",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Rebecca Ferguson",
+          "role": "Lady Jessica",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Josh Brolin",
+          "role": "Gurney Halleck",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Austin Butler",
+          "role": "Feyd-Rautha",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Florence Pugh",
+          "role": "Princess Irulan",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Dave Bautista",
+          "role": "Rabban",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Christopher Walken",
+          "role": "Emperor Shaddam IV",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Léa Seydoux",
+          "role": "Lady Margot Fenring",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Souheila Yacoub",
+          "role": "Shishakli",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Stellan Skarsgård",
+          "role": "Baron Vladimir Harkonnen",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Charlotte Rampling",
+          "role": "Reverend Mother Mohiam",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Javier Bardem",
+          "role": "Stilgar",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Alison Halsted",
+          "role": "The Maker Keeper",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Anya Taylor-Joy",
+          "role": "Alia Atreides (uncredited)",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Babs Olusanmokun",
+          "role": "Jamis",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Roger Yuan",
+          "role": "Lieutenant Lanville",
+          "type": "(Actor)",
+          "img": ""
+        }
+      ],
+      "crew": [
+        {
+          "name": "Greig Fraser",
+          "job": "Director of Photography"
+        },
+        {
+          "name": "Joe Walker",
+          "job": "Editor"
+        },
+        {
+          "name": "Hans Zimmer",
+          "job": "Composer"
+        },
+        {
+          "name": "Patrice Vermette",
+          "job": "Production Designer"
+        },
+        {
+          "name": "Jacqueline West",
+          "job": "Costume Designer"
+        },
+        {
+          "name": "Paul Lambert",
+          "job": "VFX Supervisor"
+        },
+        {
+          "name": "Eric Roth",
+          "job": "Additional Literary Material"
+        },
+        {
+          "name": "Craig Mazin",
+          "job": "Additional Literary Material"
+        },
+        {
+          "name": "David Peterson",
+          "job": "Language Coach (Chakobsa)"
+        },
+        {
+          "name": "Jessie Peterson",
+          "job": "Language Coach (Chakobsa)"
+        },
+        {
+          "name": "Fabien Enjalric",
+          "job": "Dialect Coach"
+        },
+        {
+          "name": "Frank Herbert",
+          "job": "Based on novel by"
+        }
+      ],
+      "counts": {
+        "cast": 17,
+        "crew": 12,
+        "uniquePeople": 35
+      },
+      "differsFromDataJs": {
+        "writer": "data.js lists only Jon Spaihts; Wikipedia credits Villeneuve and Spaihts",
+        "runtime": "data.js 166, Wikipedia 165"
+      },
+      "missing": [
+        "Thai title / Thai release date",
+        "character names in Thai",
+        "casting director, sound, makeup and most department heads",
+        "actor photos"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dune:_Part_Two"
+      ]
+    },
+    {
+      "id": "the-substance",
+      "title": "The Substance",
+      "year": 2024,
+      "director": "Coralie Fargeat",
+      "writer": "Coralie Fargeat",
+      "studio": "Working Title Films",
+      "releaseDate": "20 Sep 2024",
+      "runtime": "141 mins",
+      "directors": [
+        "Coralie Fargeat"
+      ],
+      "writers": [
+        "Coralie Fargeat"
+      ],
+      "producers": [
+        "Coralie Fargeat",
+        "Tim Bevan",
+        "Eric Fellner"
+      ],
+      "studios": [
+        "Working Title Films",
+        "Blacksmith",
+        "A Good Story"
+      ],
+      "distributors": [
+        {
+          "name": "Mubi",
+          "region": "United States, United Kingdom"
+        },
+        {
+          "name": "Metropolitan Filmexport",
+          "region": "France"
+        }
+      ],
+      "releaseDates": [
+        {
+          "date": "2024-05-19",
+          "place": "Cannes"
+        },
+        {
+          "date": "2024-09-20",
+          "place": "United States, United Kingdom"
+        },
+        {
+          "date": "2024-11-06",
+          "place": "France"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Demi Moore",
+          "role": "Elisabeth Sparkle",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Margaret Qualley",
+          "role": "Sue",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Dennis Quaid",
+          "role": "Harvey",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Edward Hamilton-Clark",
+          "role": "Fred",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Gore Abrams",
+          "role": "Oliver",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Oscar Lesage",
+          "role": "Troy",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Christian Erickson",
+          "role": "Man at diner",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Robin Greer",
+          "role": "Nurse",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Tom Morton",
+          "role": "Doctor",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Hugo Diego Garcia",
+          "role": "Diego",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Yann Bean",
+          "role": "The Substance (voice)",
+          "type": "(Actor)",
+          "img": ""
+        }
+      ],
+      "crew": [
+        {
+          "name": "Benjamin Kračun",
+          "job": "Director of Photography"
+        },
+        {
+          "name": "Coralie Fargeat",
+          "job": "Editor"
+        },
+        {
+          "name": "Jérôme Eltabet",
+          "job": "Editor"
+        },
+        {
+          "name": "Valentin Feron",
+          "job": "Editor"
+        },
+        {
+          "name": "Raffertie",
+          "job": "Composer"
+        }
+      ],
+      "counts": {
+        "cast": 11,
+        "crew": 5,
+        "uniquePeople": 18
+      },
+      "differsFromDataJs": {},
+      "missing": [
+        "Thai title / Thai release date",
+        "makeup and prosthetics team (the film is famous for it, but not in the infobox)",
+        "production and costume design",
+        "actor photos"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Substance"
+      ]
+    },
+    {
+      "id": "past-lives",
+      "title": "Past Lives",
+      "year": 2023,
+      "director": "Celine Song",
+      "writer": "Celine Song",
+      "studio": "CJ ENM",
+      "releaseDate": "2 Jun 2023",
+      "runtime": "106 mins",
+      "directors": [
+        "Celine Song"
+      ],
+      "writers": [
+        "Celine Song"
+      ],
+      "producers": [
+        "David Hinojosa",
+        "Christine Vachon",
+        "Pamela Koffler"
+      ],
+      "studios": [
+        "CJ ENM",
+        "Killer Films",
+        "2AM"
+      ],
+      "distributors": [
+        {
+          "name": "A24",
+          "region": "United States"
+        },
+        {
+          "name": "CJ ENM",
+          "region": "South Korea"
+        }
+      ],
+      "releaseDates": [
+        {
+          "date": "2023-01-21",
+          "place": "Sundance"
+        },
+        {
+          "date": "2023-06-02",
+          "place": "United States"
+        },
+        {
+          "date": "2024-02-26",
+          "place": "South Korea"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Greta Lee",
+          "role": "Nora Moon / Moon Na Young",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Seung Ah Moon",
+          "role": "Young Nora",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Teo Yoo",
+          "role": "Jung Hae Sung",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Seung Min Yim",
+          "role": "Young Jung Hae Sung",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "John Magaro",
+          "role": "Arthur Zaturansky",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Ji-Hye Yoon",
+          "role": "Nora's mother",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Choi Won-young",
+          "role": "Nora's father",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Min Young Ahn",
+          "role": "Hae Sung's mother",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Jojo T. Gibbs",
+          "role": "Janice",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Emily Cass McDonnell",
+          "role": "Rachel",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Federico Rodriguez",
+          "role": "Robert",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Conrad Schott",
+          "role": "Peter",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Kristen Sieh",
+          "role": "Heather",
+          "type": "(Actor)",
+          "img": ""
+        }
+      ],
+      "crew": [
+        {
+          "name": "Shabier Kirchner",
+          "job": "Director of Photography"
+        },
+        {
+          "name": "Keith Fraase",
+          "job": "Editor"
+        },
+        {
+          "name": "Christopher Bear",
+          "job": "Composer"
+        },
+        {
+          "name": "Daniel Rossen",
+          "job": "Composer"
+        }
+      ],
+      "counts": {
+        "cast": 13,
+        "crew": 4,
+        "uniquePeople": 21
+      },
+      "differsFromDataJs": {
+        "studio": "data.js says A24, which is the US distributor; production companies are CJ ENM, Killer Films, 2AM"
+      },
+      "missing": [
+        "Thai title / Thai release date",
+        "production and costume design",
+        "actor photos"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Past_Lives_(film)"
+      ]
+    },
+    {
+      "id": "flow",
+      "title": "Flow",
+      "year": 2024,
+      "director": "Gints Zilbalodis",
+      "writer": "Gints Zilbalodis",
+      "studio": "Sacrebleu Productions",
+      "releaseDate": "29 Aug 2024",
+      "runtime": "85 mins",
+      "directors": [
+        "Gints Zilbalodis"
+      ],
+      "writers": [
+        "Gints Zilbalodis",
+        "Matīss Kaža"
+      ],
+      "producers": [
+        "Matīss Kaža",
+        "Gints Zilbalodis",
+        "Ron Dyens",
+        "Gregory Zalcman"
+      ],
+      "studios": [
+        "Sacrebleu Productions",
+        "Take Five",
+        "Dream Well Studio"
+      ],
+      "distributors": [
+        {
+          "name": "Baltic Content Media",
+          "region": "Latvia"
+        },
+        {
+          "name": "UFO Distribution",
+          "region": "France"
+        },
+        {
+          "name": "Le Parc Distribution",
+          "region": "Belgium"
+        }
+      ],
+      "releaseDates": [
+        {
+          "date": "2024-05-22",
+          "place": "Cannes"
+        },
+        {
+          "date": "2024-08-29",
+          "place": "Latvia"
+        },
+        {
+          "date": "2024-10-30",
+          "place": "France"
+        },
+        {
+          "date": "2025-01-15",
+          "place": "Belgium"
+        }
+      ],
+      "cast": [],
+      "crew": [
+        {
+          "name": "Gints Zilbalodis",
+          "job": "Editor"
+        },
+        {
+          "name": "Gints Zilbalodis",
+          "job": "Composer"
+        },
+        {
+          "name": "Rihards Zaļupe",
+          "job": "Composer"
+        }
+      ],
+      "counts": {
+        "cast": 0,
+        "crew": 3,
+        "uniquePeople": 5
+      },
+      "differsFromDataJs": {
+        "writer": "data.js lists only Zilbalodis; Wikipedia adds Matīss Kaža"
+      },
+      "missing": [
+        "no cast at all (dialogue-free animation, animals only)",
+        "animators, sound designers and the rest of the animation crew",
+        "Thai title / Thai release date"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Flow_(2024_film)"
+      ]
+    },
+    {
+      "id": "anora",
+      "title": "Anora",
+      "year": 2024,
+      "director": "Sean Baker",
+      "writer": "Sean Baker",
+      "studio": "FilmNation Entertainment",
+      "releaseDate": "18 Oct 2024",
+      "runtime": "139 mins",
+      "directors": [
+        "Sean Baker"
+      ],
+      "writers": [
+        "Sean Baker"
+      ],
+      "producers": [
+        "Alex Coco",
+        "Samantha Quan",
+        "Sean Baker"
+      ],
+      "studios": [
+        "FilmNation Entertainment",
+        "Cre Film"
+      ],
+      "distributors": [
+        {
+          "name": "Neon",
+          "region": "United States, Canada"
+        },
+        {
+          "name": "Focus Features",
+          "region": "International"
+        }
+      ],
+      "releaseDates": [
+        {
+          "date": "2024-05-21",
+          "place": "Cannes"
+        },
+        {
+          "date": "2024-10-18",
+          "place": "United States"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Mikey Madison",
+          "role": "Anora \"Ani\" Mikheeva",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Mark Eydelshteyn",
+          "role": "Ivan \"Vanya\" Zakharov",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Yura Borisov",
+          "role": "Igor",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Karren Karagulian",
+          "role": "Toros",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Vache Tovmasyan",
+          "role": "Garnik",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Aleksei Serebryakov",
+          "role": "Nikolai Zakharov",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Darya Ekamasova",
+          "role": "Galina Zakharova",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Luna Sofía Miranda",
+          "role": "Lulu",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Lindsey Normington",
+          "role": "Diamond",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Vincent Radwinsky",
+          "role": "Jimmy",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Anton Bitter",
+          "role": "Tom",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Ivy Wolk",
+          "role": "Crystal",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Vlad Mamai",
+          "role": "Aleks",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Maria Tichinskaya",
+          "role": "Dasha",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Charles Jang",
+          "role": "Vegas hotel manager",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Emily Weider",
+          "role": "Nikki",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Brittney Rodriguez",
+          "role": "Dawn",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Sophia Carnabuci",
+          "role": "Jenny",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Ella Rubin",
+          "role": "Vera",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Alena Gurevich",
+          "role": "Klara",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Artyom Trubnikov",
+          "role": "Michael Sharnov",
+          "type": "(Actor)",
+          "img": ""
+        },
+        {
+          "name": "Michael Sergio",
+          "role": "Judge",
+          "type": "(Actor)",
+          "img": ""
+        }
+      ],
+      "crew": [
+        {
+          "name": "Drew Daniels",
+          "job": "Director of Photography"
+        },
+        {
+          "name": "Sean Baker",
+          "job": "Editor"
+        }
+      ],
+      "counts": {
+        "cast": 22,
+        "crew": 2,
+        "uniquePeople": 26
+      },
+      "differsFromDataJs": {
+        "studio": "data.js says Neon, which is the US distributor; production companies are FilmNation Entertainment and Cre Film"
+      },
+      "missing": [
+        "composer (none listed; the film uses existing songs)",
+        "production and costume design",
+        "Thai title / Thai release date",
+        "actor photos"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Anora"
+      ]
+    }
+  ]
+}
